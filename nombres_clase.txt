@@ -1,2 +1,3 @@
 Acá se debe agregar un nombre y un apellido:
 - Cristian Diaz
+- Miguel Granados
